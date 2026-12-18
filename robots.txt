@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kak-nastroit-vpn.com/sitemap.xml
